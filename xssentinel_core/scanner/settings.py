@@ -35,11 +35,11 @@ from typing import Iterable
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 
-from xssentinel_core.runtime.engine import BANNER, FINGERPRINT_ID, rafashacodeid as _rafashacodeid, verify_identity
+from xssentinel_core.runtime.engine import BANNER, FINGERPRINT_ID, zerofern as _zerofern, verify_identity
 
 PAYLOAD_FILE = BASE_DIR / "xssentinel_core" / "manifest" / "payloads" / "xss-payloads.txt"
 USER_AGENT_FILE = BASE_DIR / "useragents.txt"
-FINGERPRINT_FILE = BASE_DIR / "xssentinel_core" / "fingerprint" / "rafashacodeid.sig"
+FINGERPRINT_FILE = BASE_DIR / "xssentinel_core" / "fingerprint" / "zerofern.sig"
 INSECURE_SSL_CONTEXT = ssl._create_unverified_context()
 
 RESET = "\033[0m"
@@ -53,8 +53,8 @@ BLUE = "\033[34m"
 BRIGHT_TOSCA = "\033[96m"
 MAGENTA = "\033[35m"
 
-def rafashacodeid() -> dict[str, str]:
-    return _rafashacodeid()
+def zerofern() -> dict[str, str]:
+    return _zerofern()
 
 VOID_TAGS = {
     "area",
