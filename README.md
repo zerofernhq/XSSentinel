@@ -410,21 +410,6 @@ If XSSentinel helps with research, QA, or defensive security work, a coffee help
 
 Always verify the address and network before sending. Never send assets from an unsupported network or exchange format.
 
-## Contributing
-
-XSSentinel is maintained by [Rafasha Alfiandi](https://github.com/rafashaalfiandi). Contributions from security researchers, Python developers, QA engineers, and documentation contributors are welcome.
-
-<p align="left">
-  <a href="https://github.com/fahmiammar" title="Fahmi Ammar">
-    <img src="https://github.com/fahmiammar.png?size=120" alt="Fahmi Ammar" width="88" height="88" style="border-radius: 50%;">
-  </a>
-  <a href="https://github.com/ruyynn" title="ruyynn">
-    <img src="https://github.com/ruyynn.png?size=120" alt="ruyynn" width="88" height="88" style="border-radius: 50%;">
-  </a>
-</p>
-
-**Collaborators:** [Fahmi Ammar](https://github.com/fahmiammar) and [ruyynn](https://github.com/ruyynn)
-
 To contribute to this project, open an issue or pull request with a focused, reproducible improvement. Useful contributions include:
 
 - Report reproducible bugs with the target behavior, command, environment, and expected result.
