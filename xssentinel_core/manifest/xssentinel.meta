@@ -1,0 +1,4 @@
+name=xssentinel
+command=xssentinel
+fingerprint=zerofern
+layout=core/runtime/engine/payloads/signatures/cache/state
