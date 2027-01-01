@@ -5,11 +5,11 @@ from __future__ import annotations
 import hashlib
 from pathlib import Path
 
-FINGERPRINT_ID = "rafashacodeid"
+FINGERPRINT_ID = "zerofern"
 AUTHOR_URL = "https://github.com/rafashaalfiandi"
-FINGERPRINT_SIGNATURE = "xsentinel-core-runtime-rafashacodeid"
+FINGERPRINT_SIGNATURE = "xsentinel-core-runtime-zerofern"
 EXPECTED_BANNER_SHA256 = "ac762b9d4f14fc3f195dd4f1289137841e00c599d8462e80c38094fcd1afe776"
-EXPECTED_IDENTITY_SHA256 = "deb1c91d3745bd8e7968b6307d31721ca75c187700cf88cef047c6ec8b27882f"
+EXPECTED_IDENTITY_SHA256 = "a5d249f12faf4c837d5c198ac2f7a612f16be47898e54aba49e9c9d11e3629b1"
 ALLOWED_ENTRYPOINT_NAMES = {"xssentinel", "main.py"}
 
 BANNER = r"""
@@ -21,7 +21,7 @@ BANNER = r"""
 """
 
 
-def rafashacodeid() -> dict[str, str]:
+def zerofern() -> dict[str, str]:
     return {
         "fingerprint": FINGERPRINT_ID,
         "signature": FINGERPRINT_SIGNATURE,

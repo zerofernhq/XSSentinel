@@ -32,7 +32,7 @@ def print_banner() -> None:
     white = "\033[37m"
     print(BANNER)
     dark_red = "\033[31m"
-    print(f"                 {white}rafashacode.id{RESET}  \u2022  XSS {BOLD}{dark_red}Scanner{RESET}")
+    print(f"                       {white}zerofern{RESET}  \u2022  XSS {BOLD}{dark_red}Scanner{RESET}")
     print()
 
 
