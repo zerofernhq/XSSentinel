@@ -289,7 +289,6 @@ Before `-update` switches branches or pulls, the updater checks the source check
 | `--max-fields N` | Override the default eight-field cap. |
 | `--json-report PATH` | Write a redacted JSON report without overwriting an existing file. |
 | `--test-headers[=NAMES]` | Opt in to inert GET reflection diagnostics for the allowlisted header set; optional selection is comma-separated. |
-| `--smart` | No-op (smart mode is the permanent default; accepted for compatibility). |
 | `-update` | Pull the latest source and reinstall the runtime. |
 | `-restart` | Clean the cache and reinstall from the saved source project. |
 | `-h`, `-help` | Show help and examples. |
