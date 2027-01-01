@@ -79,6 +79,7 @@ The project aims to be fast to try, easy to inspect, and practical to extend wit
 
 ## Recent improvements (smart detection & validation)
 
+- **Smart mode is the permanent default**: context-aware payload prioritization and selection run on every scan. No `--smart` flag is required; the flag is accepted as a no-op for compatibility with older commands.
 - **Smarter payload prioritization**: short high-signal vectors (SVG/img/details, attribute breakouts, script breakouts) are forced earlier; scoring prefers practical length and executable contexts.
 - **Richer context probes**: additional probes for attribute, comment, style, and template-like reflections so the scanner learns the right context faster.
 - **Stronger confidence scoring**: browser confirmation still dominates, but pure weak/raw reflection is capped so high-confidence/`[VALID]` is reserved for well-correlated evidence — fewer false positives.
@@ -88,6 +89,7 @@ The project aims to be fast to try, easy to inspect, and practical to extend wit
 
 ## Features
 
+- **Smart mode on by default** — context-aware prioritization, no extra flag needed.
 - Scans GET and POST input surfaces discovered from a target URL.
 - Tests one parameter at a time by default for clearer evidence.
 - Supports multi-parameter testing with `--all-params`.
@@ -279,7 +281,7 @@ Before `-update` switches branches or pulls, the updater checks the source check
 
 | Command or option | Description |
 | --- | --- |
-| `xssentinel <url>` | Scan a target URL. Prompts for a URL when omitted. |
+| `xssentinel <url>` | Scan a target URL. Prompts for a URL when omitted. Smart mode is always on. |
 | `--all-params` | Send each payload to all query parameters in one request. |
 | `--stop-on-confirmed` | Stop after the first confirmed result. |
 | `-f`, `--file` | Load target URLs from a file. |
@@ -287,11 +289,12 @@ Before `-update` switches branches or pulls, the updater checks the source check
 | `--max-fields N` | Override the default eight-field cap. |
 | `--json-report PATH` | Write a redacted JSON report without overwriting an existing file. |
 | `--test-headers[=NAMES]` | Opt in to inert GET reflection diagnostics for the allowlisted header set; optional selection is comma-separated. |
+| `--smart` | No-op (smart mode is the permanent default; accepted for compatibility). |
 | `-update` | Pull the latest source and reinstall the runtime. |
 | `-restart` | Clean the cache and reinstall from the saved source project. |
 | `-h`, `-help` | Show help and examples. |
 
-By default, XSSentinel tests one parameter per request for clearer evidence, tests discovered parameters in parallel, and continues with other targets after a confirmed result. File modes use the parameters already present in the file and test POST data first.
+By default, XSSentinel runs in **smart mode** (context-aware payload prioritization — no `--smart` flag required), tests one parameter per request for clearer evidence, tests discovered parameters in parallel, and continues with other targets after a confirmed result. File modes use the parameters already present in the file and test POST data first.
 
 ### Scope and request safety configuration
 
